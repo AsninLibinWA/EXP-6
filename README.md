@@ -47,6 +47,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
+<img width="900" height="760" alt="WhatsApp Image 2026-12-05 at 10 28 02 PM" src="https://github.com/user-attachments/assets/1869e527-cb0e-47a6-9059-c8ad361a583a" />
+
 <img width="784" height="469" alt="image" src="https://github.com/user-attachments/assets/39cc5c82-7ade-418d-8b03-6351d1b88e47" />
 <img width="1041" height="620" alt="image" src="https://github.com/user-attachments/assets/82354842-0ea2-45c4-9772-11b700176fbb" />
 
